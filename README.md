@@ -4,6 +4,8 @@
 [![Go](https://img.shields.io/badge/Go-1.24+-00ADD8?logo=go&logoColor=white)](https://go.dev/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
+> **[DEPRECATED / SUPERSEDED]:** This repository is superseded by [`hairglasses-oss/oss-workstation-mcp`](https://github.com/hairglasses-oss/oss-workstation-mcp) (and `hairglasses-oss/oss-systemd-tmux-mcp`) alongside the active core workstation MCP servers. Retained for archival reference only.
+
 Public-safe Go sample for MCP-style workstation automation patterns: typed tool
 contracts, dry-run desktop action plans, synthetic readiness snapshots,
 configuration drift summaries, and response-budgeted CLI output.
